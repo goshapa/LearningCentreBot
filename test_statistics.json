@@ -1,0 +1,68 @@
+[
+  {
+    "user_id": 7325040874,
+    "username": "xokezal",
+    "name": "фыв",
+    "level": "upperintermediate",
+    "score": 16,
+    "total": 30,
+    "percentage": 53,
+    "timestamp": "2025-09-13T13:06:40.812562",
+    "date": "2025-09-13 13:06:40"
+  },
+  {
+    "user_id": 7325040874,
+    "username": "xokezal",
+    "name": "asd",
+    "level": "advanced",
+    "score": 6,
+    "total": 30,
+    "percentage": 20,
+    "timestamp": "2025-09-13T13:12:06.818367",
+    "date": "2025-09-13 13:12:06"
+  },
+  {
+    "user_id": 7325040874,
+    "username": "xokezal",
+    "name": "asd",
+    "level": "advanced",
+    "score": 6,
+    "total": 30,
+    "percentage": 20,
+    "timestamp": "2025-09-13T13:12:19.375303",
+    "date": "2025-09-13 13:12:19"
+  },
+  {
+    "user_id": 7620405751,
+    "username": "NetneGoshapa",
+    "name": "Гоша",
+    "level": "advanced",
+    "score": 12,
+    "total": 30,
+    "percentage": 40,
+    "timestamp": "2025-09-13T17:29:39.927515",
+    "date": "2025-09-13 17:29:39"
+  },
+  {
+    "user_id": 7325040874,
+    "username": "xokezal",
+    "name": "asdf",
+    "level": "intermediate",
+    "score": 12,
+    "total": 30,
+    "percentage": 40,
+    "timestamp": "2025-09-14T09:43:47.094163",
+    "date": "2025-09-14 09:43:47"
+  },
+  {
+    "user_id": 7325040874,
+    "username": "xokezal",
+    "name": "asdf",
+    "level": "intermediate",
+    "score": 12,
+    "total": 30,
+    "percentage": 40,
+    "timestamp": "2025-09-14T09:43:57.913897",
+    "date": "2025-09-14 09:43:57"
+  }
+]

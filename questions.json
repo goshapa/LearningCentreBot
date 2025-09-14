@@ -1,0 +1,1120 @@
+{
+  "levels": {
+    "beginner": {
+      "name": "Beginner (A1)",
+      "description": "Начальный уровень",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What ___ your name?",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 2,
+          "question": "I ___ from Uzbekistan.",
+          "options": ["is", "am", "are"],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "She ___ my friend.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 4,
+          "question": "They ___ from Italy.",
+          "options": ["am", "is", "are"],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "___ you a student?",
+          "options": ["Are", "Is", "Am"],
+          "correct": 0
+        },
+        {
+          "id": 6,
+          "question": "This is my ___ (книга).",
+          "options": ["pen", "book", "bag"],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "My brother ___ 12 years old.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 8,
+          "question": "How old ___ you?",
+          "options": ["am", "are", "is"],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "We ___ in the park.",
+          "options": ["is", "are", "am"],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "I ___ pizza.",
+          "options": ["like", "likes", "liking"],
+          "correct": 0
+        },
+        {
+          "id": 11,
+          "question": "She ___ English very well.",
+          "options": ["speak", "speaks", "speaking"],
+          "correct": 1
+        },
+        {
+          "id": 12,
+          "question": "What ___ this? – It's a pen.",
+          "options": ["am", "is", "are"],
+          "correct": 1
+        },
+        {
+          "id": 13,
+          "question": "My father ___ at home now.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 14,
+          "question": "I have two ___ (собаки).",
+          "options": ["dog", "dogs", "doges"],
+          "correct": 1
+        },
+        {
+          "id": 15,
+          "question": "We ___ TV every evening.",
+          "options": ["watch", "watches", "watching"],
+          "correct": 0
+        },
+        {
+          "id": 16,
+          "question": "Today is ___ (понедельник).",
+          "options": ["Monday", "Friday", "Sunday"],
+          "correct": 0
+        },
+        {
+          "id": 17,
+          "question": "This is ___ house.",
+          "options": ["my", "me", "mine"],
+          "correct": 0
+        },
+        {
+          "id": 18,
+          "question": "The cat is ___ the table.",
+          "options": ["on", "in", "at"],
+          "correct": 0
+        },
+        {
+          "id": 19,
+          "question": "He ___ football every Sunday.",
+          "options": ["plays", "play", "playing"],
+          "correct": 0
+        },
+        {
+          "id": 20,
+          "question": "Can you ___ English?",
+          "options": ["speak", "speaks", "speaking"],
+          "correct": 0
+        },
+        {
+          "id": 21,
+          "question": "My sister ___ very tall.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 22,
+          "question": "I usually ___ breakfast at 8.",
+          "options": ["has", "have", "having"],
+          "correct": 1
+        },
+        {
+          "id": 23,
+          "question": "There ___ three chairs in the room.",
+          "options": ["is", "are", "am"],
+          "correct": 1
+        },
+        {
+          "id": 24,
+          "question": "We ___ happy.",
+          "options": ["is", "are", "am"],
+          "correct": 1
+        },
+        {
+          "id": 25,
+          "question": "He ___ not here now.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 26,
+          "question": "What ___ you doing?",
+          "options": ["is", "are", "am"],
+          "correct": 1
+        },
+        {
+          "id": 27,
+          "question": "I ___ tea, not coffee.",
+          "options": ["want", "wants", "wanting"],
+          "correct": 0
+        },
+        {
+          "id": 28,
+          "question": "They ___ from Tashkent.",
+          "options": ["am", "are", "is"],
+          "correct": 1
+        },
+        {
+          "id": 29,
+          "question": "She ___ to school every day.",
+          "options": ["go", "goes", "going"],
+          "correct": 1
+        },
+        {
+          "id": 30,
+          "question": "___ is your favorite color?",
+          "options": ["What", "Who", "Where"],
+          "correct": 0
+        }
+      ]
+    },
+    "elementary": {
+      "name": "Elementary (A2)",
+      "description": "Элементарный уровень",
+      "questions": [
+        {
+          "id": 31,
+          "question": "Where ___ you last night?",
+          "options": ["was", "were", "are"],
+          "correct": 1
+        },
+        {
+          "id": 32,
+          "question": "She ___ in London last summer.",
+          "options": ["was", "were", "is"],
+          "correct": 0
+        },
+        {
+          "id": 33,
+          "question": "They usually ___ TV in the evening.",
+          "options": ["watch", "watches", "watching"],
+          "correct": 0
+        },
+        {
+          "id": 34,
+          "question": "There aren't ___ apples in the fridge.",
+          "options": ["some", "any", "much"],
+          "correct": 1
+        },
+        {
+          "id": 35,
+          "question": "I have ___ friends in Italy.",
+          "options": ["some", "any", "much"],
+          "correct": 0
+        },
+        {
+          "id": 36,
+          "question": "How ___ money do you have?",
+          "options": ["many", "much", "some"],
+          "correct": 1
+        },
+        {
+          "id": 37,
+          "question": "She can ___ French.",
+          "options": ["speaks", "speak", "speaking"],
+          "correct": 1
+        },
+        {
+          "id": 38,
+          "question": "We ___ go to the cinema at weekends.",
+          "options": ["usually", "much", "never"],
+          "correct": 0
+        },
+        {
+          "id": 39,
+          "question": "He ___ swimming at the moment.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        },
+        {
+          "id": 40,
+          "question": "They ___ in the park yesterday.",
+          "options": ["was", "were", "are"],
+          "correct": 1
+        },
+        {
+          "id": 41,
+          "question": "I ___ to Paris last year.",
+          "options": ["go", "went", "goes"],
+          "correct": 1
+        },
+        {
+          "id": 42,
+          "question": "Did you ___ your homework yesterday?",
+          "options": ["do", "did", "done"],
+          "correct": 0
+        },
+        {
+          "id": 43,
+          "question": "She ___ like pizza.",
+          "options": ["don't", "doesn't", "isn't"],
+          "correct": 1
+        },
+        {
+          "id": 44,
+          "question": "What ___ you doing now?",
+          "options": ["is", "are", "do"],
+          "correct": 1
+        },
+        {
+          "id": 45,
+          "question": "My brother ___ very well.",
+          "options": ["can sing", "cans sing", "can sings"],
+          "correct": 0
+        },
+        {
+          "id": 46,
+          "question": "It's the ___ expensive hotel in town.",
+          "options": ["more", "most", "bestest"],
+          "correct": 1
+        },
+        {
+          "id": 47,
+          "question": "My car is ___ than yours.",
+          "options": ["faster", "more fast", "fastest"],
+          "correct": 0
+        },
+        {
+          "id": 48,
+          "question": "I want ___ water, please.",
+          "options": ["a", "some", "any"],
+          "correct": 1
+        },
+        {
+          "id": 49,
+          "question": "There ___ a bank near here.",
+          "options": ["is", "are", "have"],
+          "correct": 0
+        },
+        {
+          "id": 50,
+          "question": "We didn't ___ to school yesterday.",
+          "options": ["go", "went", "goes"],
+          "correct": 0
+        },
+        {
+          "id": 51,
+          "question": "I ___ shopping every Saturday.",
+          "options": ["goes", "go", "going"],
+          "correct": 1
+        },
+        {
+          "id": 52,
+          "question": "She is ___ than her sister.",
+          "options": ["tall", "taller", "tallest"],
+          "correct": 1
+        },
+        {
+          "id": 53,
+          "question": "He ___ in a bank.",
+          "options": ["working", "work", "works"],
+          "correct": 2
+        },
+        {
+          "id": 54,
+          "question": "Excuse me, ___ I open the window?",
+          "options": ["must", "can", "should"],
+          "correct": 1
+        },
+        {
+          "id": 55,
+          "question": "We ___ English every day.",
+          "options": ["studying", "studies", "study"],
+          "correct": 2
+        },
+        {
+          "id": 56,
+          "question": "He is very ___ (дружелюбный).",
+          "options": ["friendly", "friend", "friendliness"],
+          "correct": 0
+        },
+        {
+          "id": 57,
+          "question": "They ___ at home last night.",
+          "options": ["was", "were", "are"],
+          "correct": 1
+        },
+        {
+          "id": 58,
+          "question": "How often do you ___ tennis?",
+          "options": ["plays", "play", "playing"],
+          "correct": 1
+        },
+        {
+          "id": 59,
+          "question": "My birthday is ___ July.",
+          "options": ["in", "on", "at"],
+          "correct": 0
+        },
+        {
+          "id": 60,
+          "question": "She ___ going to visit her grandma tomorrow.",
+          "options": ["is", "are", "am"],
+          "correct": 0
+        }
+      ]
+    },
+    "preintermediate": {
+      "name": "Pre-Intermediate (A2+)",
+      "description": "Пред-средний уровень",
+      "questions": [
+        {
+          "id": 61,
+          "question": "I have ___ working here for five years.",
+          "options": ["be", "been", "being"],
+          "correct": 1
+        },
+        {
+          "id": 62,
+          "question": "If I ___ you, I would study harder.",
+          "options": ["was", "were", "am"],
+          "correct": 1
+        },
+        {
+          "id": 63,
+          "question": "She ___ to London three times.",
+          "options": ["has been", "have been", "was"],
+          "correct": 0
+        },
+        {
+          "id": 64,
+          "question": "I'm looking forward ___ you again.",
+          "options": ["to see", "to seeing", "see"],
+          "correct": 1
+        },
+        {
+          "id": 65,
+          "question": "The book ___ by millions of people.",
+          "options": ["was read", "read", "reads"],
+          "correct": 0
+        },
+        {
+          "id": 66,
+          "question": "We ___ TV when the phone rang.",
+          "options": ["watched", "were watching", "watch"],
+          "correct": 1
+        },
+        {
+          "id": 67,
+          "question": "He ___ swim very well.",
+          "options": ["can", "cans", "can to"],
+          "correct": 0
+        },
+        {
+          "id": 68,
+          "question": "My house is ___ than yours.",
+          "options": ["big", "bigger", "biggest"],
+          "correct": 1
+        },
+        {
+          "id": 69,
+          "question": "This is the ___ day of my life.",
+          "options": ["happy", "happier", "happiest"],
+          "correct": 2
+        },
+        {
+          "id": 70,
+          "question": "I usually ___ up at 7 o'clock.",
+          "options": ["get", "gets", "getting"],
+          "correct": 0
+        },
+        {
+          "id": 71,
+          "question": "There ___ a cinema near my house.",
+          "options": ["is", "are", "have"],
+          "correct": 0
+        },
+        {
+          "id": 72,
+          "question": "We ___ to the park every weekend.",
+          "options": ["go", "goes", "going"],
+          "correct": 0
+        },
+        {
+          "id": 73,
+          "question": "She ___ in the garden yesterday.",
+          "options": ["is", "was", "were"],
+          "correct": 1
+        },
+        {
+          "id": 74,
+          "question": "How ___ apples are there?",
+          "options": ["much", "many", "some"],
+          "correct": 1
+        },
+        {
+          "id": 75,
+          "question": "How ___ milk do you want?",
+          "options": ["much", "many", "any"],
+          "correct": 0
+        },
+        {
+          "id": 76,
+          "question": "Excuse me, ___ I sit here?",
+          "options": ["can", "must", "should"],
+          "correct": 0
+        },
+        {
+          "id": 77,
+          "question": "They ___ from Uzbekistan.",
+          "options": ["is", "are", "am"],
+          "correct": 1
+        },
+        {
+          "id": 78,
+          "question": "I ___ shopping last Saturday.",
+          "options": ["go", "went", "goes"],
+          "correct": 1
+        },
+        {
+          "id": 79,
+          "question": "He usually ___ jeans.",
+          "options": ["wear", "wears", "wearing"],
+          "correct": 1
+        },
+        {
+          "id": 80,
+          "question": "We ___ English at school.",
+          "options": ["study", "studies", "studying"],
+          "correct": 0
+        },
+        {
+          "id": 81,
+          "question": "What time ___ the lesson start?",
+          "options": ["do", "does", "is"],
+          "correct": 1
+        },
+        {
+          "id": 82,
+          "question": "They ___ watching a movie now.",
+          "options": ["are", "is", "am"],
+          "correct": 0
+        },
+        {
+          "id": 83,
+          "question": "My birthday is ___ 15th May.",
+          "options": ["in", "at", "on"],
+          "correct": 2
+        },
+        {
+          "id": 84,
+          "question": "She ___ like coffee.",
+          "options": ["don't", "doesn't", "isn't"],
+          "correct": 1
+        },
+        {
+          "id": 85,
+          "question": "We ___ in London last summer.",
+          "options": ["are", "was", "were"],
+          "correct": 2
+        },
+        {
+          "id": 86,
+          "question": "What ___ you doing?",
+          "options": ["do", "are", "is"],
+          "correct": 1
+        },
+        {
+          "id": 87,
+          "question": "I ___ pizza last night.",
+          "options": ["eat", "ate", "eating"],
+          "correct": 1
+        },
+        {
+          "id": 88,
+          "question": "How often do you ___ tennis?",
+          "options": ["play", "plays", "playing"],
+          "correct": 0
+        },
+        {
+          "id": 89,
+          "question": "There are ___ books on the table.",
+          "options": ["some", "any", "much"],
+          "correct": 0
+        },
+        {
+          "id": 90,
+          "question": "I don't have ___ money.",
+          "options": ["some", "any", "much"],
+          "correct": 1
+        }
+      ]
+    },
+    "intermediate": {
+      "name": "Intermediate (B1)",
+      "description": "Средний уровень",
+      "questions": [
+        {
+          "id": 91,
+          "question": "I ___ my homework when you called me.",
+          "options": ["did", "was doing", "do"],
+          "correct": 1
+        },
+        {
+          "id": 92,
+          "question": "She ___ already seen this film.",
+          "options": ["has", "have", "had"],
+          "correct": 0
+        },
+        {
+          "id": 93,
+          "question": "We ___ in London since 2015.",
+          "options": ["live", "have lived", "lived"],
+          "correct": 1
+        },
+        {
+          "id": 94,
+          "question": "I ___ to Paris last summer.",
+          "options": ["have been", "went", "go"],
+          "correct": 1
+        },
+        {
+          "id": 95,
+          "question": "While he ___ TV, his sister was reading a book.",
+          "options": ["watched", "was watching", "watches"],
+          "correct": 1
+        },
+        {
+          "id": 96,
+          "question": "If it ___ tomorrow, we will stay at home.",
+          "options": ["rain", "rains", "rained"],
+          "correct": 1
+        },
+        {
+          "id": 97,
+          "question": "By the time we arrived, the train ___.",
+          "options": ["left", "has left", "had left"],
+          "correct": 2
+        },
+        {
+          "id": 98,
+          "question": "She is ___ to be a doctor.",
+          "options": ["going", "goes", "will"],
+          "correct": 0
+        },
+        {
+          "id": 99,
+          "question": "I think it ___ rain later.",
+          "options": ["going to", "will", "is"],
+          "correct": 1
+        },
+        {
+          "id": 100,
+          "question": "They ___ football when I saw them yesterday.",
+          "options": ["play", "were playing", "played"],
+          "correct": 1
+        },
+        {
+          "id": 101,
+          "question": "Have you ever ___ to Japan?",
+          "options": ["be", "been", "was"],
+          "correct": 1
+        },
+        {
+          "id": 102,
+          "question": "I have lived here ___ five years.",
+          "options": ["since", "for", "from"],
+          "correct": 1
+        },
+        {
+          "id": 103,
+          "question": "We ___ dinner when the phone rang.",
+          "options": ["had", "were having", "have"],
+          "correct": 1
+        },
+        {
+          "id": 104,
+          "question": "The film was ___ than I expected.",
+          "options": ["interesting", "more interesting", "most interesting"],
+          "correct": 1
+        },
+        {
+          "id": 105,
+          "question": "My car is the ___ of all.",
+          "options": ["fast", "faster", "fastest"],
+          "correct": 2
+        },
+        {
+          "id": 106,
+          "question": "She ___ play the piano when she was six.",
+          "options": ["can", "could", "cans"],
+          "correct": 1
+        },
+        {
+          "id": 107,
+          "question": "He ___ to the party if you invite him.",
+          "options": ["come", "will come", "comes"],
+          "correct": 1
+        },
+        {
+          "id": 108,
+          "question": "I've never seen ___ a beautiful place before.",
+          "options": ["so", "such", "very"],
+          "correct": 1
+        },
+        {
+          "id": 109,
+          "question": "They ___ go to the gym twice a week.",
+          "options": ["usually", "much", "many"],
+          "correct": 0
+        },
+        {
+          "id": 110,
+          "question": "If I ___ enough money, I will buy a new phone.",
+          "options": ["have", "had", "has"],
+          "correct": 0
+        },
+        {
+          "id": 111,
+          "question": "We were tired because we ___ all day.",
+          "options": ["work", "worked", "had worked"],
+          "correct": 2
+        },
+        {
+          "id": 112,
+          "question": "She said she ___ come later.",
+          "options": ["will", "would", "can"],
+          "correct": 1
+        },
+        {
+          "id": 113,
+          "question": "The house ___ in 1990.",
+          "options": ["built", "was built", "is built"],
+          "correct": 1
+        },
+        {
+          "id": 114,
+          "question": "I'm not sure, but she ___ be at the office.",
+          "options": ["must", "might", "can't"],
+          "correct": 1
+        },
+        {
+          "id": 115,
+          "question": "He ___ his leg while he was skiing.",
+          "options": ["break", "broke", "breaks"],
+          "correct": 1
+        },
+        {
+          "id": 116,
+          "question": "The phone is ringing. – Ok, I ___ answer it.",
+          "options": ["will", "am going to", "going"],
+          "correct": 0
+        },
+        {
+          "id": 117,
+          "question": "They ___ English for two hours yesterday.",
+          "options": ["study", "studied", "were studying"],
+          "correct": 2
+        },
+        {
+          "id": 118,
+          "question": "When I was a child, I ___ to play outside every day.",
+          "options": ["used", "use", "was used"],
+          "correct": 0
+        },
+        {
+          "id": 119,
+          "question": "She asked me if I ___ help her.",
+          "options": ["can", "could", "will"],
+          "correct": 1
+        },
+        {
+          "id": 120,
+          "question": "At this time tomorrow we ___ on the beach.",
+          "options": ["will lie", "will be lying", "lie"],
+          "correct": 1
+        }
+      ]
+    },
+    "upperintermediate": {
+      "name": "Upper-Intermediate (B2)",
+      "description": "Выше среднего уровень",
+      "questions": [
+        {
+          "id": 121,
+          "question": "If I ___ more time, I would travel around the world.",
+          "options": ["have", "had", "will have"],
+          "correct": 1
+        },
+        {
+          "id": 122,
+          "question": "She said she ___ me the next day.",
+          "options": ["will call", "would call", "calls"],
+          "correct": 1
+        },
+        {
+          "id": 123,
+          "question": "By this time next year, I ___ my degree.",
+          "options": ["will finish", "will have finished", "finish"],
+          "correct": 1
+        },
+        {
+          "id": 124,
+          "question": "The weather is terrible. I wish it ___ sunny.",
+          "options": ["is", "was", "were"],
+          "correct": 2
+        },
+        {
+          "id": 125,
+          "question": "I'd rather you ___ smoke in here.",
+          "options": ["don't", "didn't", "won't"],
+          "correct": 1
+        },
+        {
+          "id": 126,
+          "question": "She's used to ___ up early.",
+          "options": ["get", "getting", "gets"],
+          "correct": 1
+        },
+        {
+          "id": 127,
+          "question": "It's no use ___ about it now.",
+          "options": ["worry", "to worry", "worrying"],
+          "correct": 2
+        },
+        {
+          "id": 128,
+          "question": "I can't help ___ when I see that film.",
+          "options": ["cry", "crying", "to cry"],
+          "correct": 1
+        },
+        {
+          "id": 129,
+          "question": "The letter ___ by now.",
+          "options": ["should arrive", "should have arrived", "should be arriving"],
+          "correct": 1
+        },
+        {
+          "id": 130,
+          "question": "You ___ me you were coming.",
+          "options": ["should tell", "should have told", "should be telling"],
+          "correct": 1
+        },
+        {
+          "id": 131,
+          "question": "Had I known about the meeting, I ___ there.",
+          "options": ["would go", "would have gone", "will go"],
+          "correct": 1
+        },
+        {
+          "id": 132,
+          "question": "Not only ___ late, but he forgot his presentation.",
+          "options": ["was he", "he was", "did he"],
+          "correct": 0
+        },
+        {
+          "id": 133,
+          "question": "Never ___ such a beautiful sunset.",
+          "options": ["I have seen", "have I seen", "I saw"],
+          "correct": 1
+        },
+        {
+          "id": 134,
+          "question": "The man ___ car was stolen called the police.",
+          "options": ["who", "whose", "which"],
+          "correct": 1
+        },
+        {
+          "id": 135,
+          "question": "This is the book ___ I told you about.",
+          "options": ["which", "whose", "who"],
+          "correct": 0
+        },
+        {
+          "id": 136,
+          "question": "If I ___ you, I would apologize.",
+          "options": ["am", "was", "were"],
+          "correct": 2
+        },
+        {
+          "id": 137,
+          "question": "The building ___ last year was very expensive.",
+          "options": ["built", "building", "to build"],
+          "correct": 0
+        },
+        {
+          "id": 138,
+          "question": "She avoided ___ about her problems.",
+          "options": ["talk", "talking", "to talk"],
+          "correct": 1
+        },
+        {
+          "id": 139,
+          "question": "I regret ___ him the truth.",
+          "options": ["tell", "telling", "to tell"],
+          "correct": 1
+        },
+        {
+          "id": 140,
+          "question": "He denied ___ the money.",
+          "options": ["steal", "stealing", "to steal"],
+          "correct": 1
+        },
+        {
+          "id": 141,
+          "question": "I wish I ___ his address.",
+          "options": ["know", "knew", "known"],
+          "correct": 1
+        },
+        {
+          "id": 142,
+          "question": "If only I ___ harder at school.",
+          "options": ["study", "studied", "had studied"],
+          "correct": 2
+        },
+        {
+          "id": 143,
+          "question": "It's time we ___.",
+          "options": ["leave", "left", "leaving"],
+          "correct": 1
+        },
+        {
+          "id": 144,
+          "question": "She acts as if she ___ the owner.",
+          "options": ["is", "was", "were"],
+          "correct": 2
+        },
+        {
+          "id": 145,
+          "question": "I'd sooner you ___ tell anyone.",
+          "options": ["don't", "didn't", "won't"],
+          "correct": 1
+        },
+        {
+          "id": 146,
+          "question": "Despite ___ hard, he failed the exam.",
+          "options": ["study", "studying", "studied"],
+          "correct": 1
+        },
+        {
+          "id": 147,
+          "question": "In spite of ___ tired, she continued working.",
+          "options": ["be", "being", "been"],
+          "correct": 1
+        },
+        {
+          "id": 148,
+          "question": "Hardly ___ the door when the phone rang.",
+          "options": ["had I opened", "I had opened", "did I open"],
+          "correct": 0
+        },
+        {
+          "id": 149,
+          "question": "Scarcely ___ when it started to rain.",
+          "options": ["we arrived", "had we arrived", "did we arrive"],
+          "correct": 1
+        },
+        {
+          "id": 150,
+          "question": "No sooner ___ than he fell asleep.",
+          "options": ["had he lain down", "he had lain down", "did he lie down"],
+          "correct": 0
+        }
+      ]
+    },
+    "advanced": {
+      "name": "Advanced (C1)",
+      "description": "Продвинутый уровень",
+      "questions": [
+        {
+          "id": 151,
+          "question": "Were it not for your help, I ___ failed.",
+          "options": ["would have", "will have", "would"],
+          "correct": 0
+        },
+        {
+          "id": 152,
+          "question": "Little ___ that his life was about to change.",
+          "options": ["did he know", "he knew", "he did know"],
+          "correct": 0
+        },
+        {
+          "id": 153,
+          "question": "Only after ___ the contract did he realize his mistake.",
+          "options": ["sign", "signing", "signed"],
+          "correct": 1
+        },
+        {
+          "id": 154,
+          "question": "Not until ___ home did she remember the appointment.",
+          "options": ["she got", "did she get", "getting"],
+          "correct": 0
+        },
+        {
+          "id": 155,
+          "question": "So tired ___ that he fell asleep immediately.",
+          "options": ["was he", "he was", "did he"],
+          "correct": 0
+        },
+        {
+          "id": 156,
+          "question": "He speaks English as if he ___ a native speaker.",
+          "options": ["is", "was", "were"],
+          "correct": 2
+        },
+        {
+          "id": 157,
+          "question": "I insist that he ___ the meeting.",
+          "options": ["attends", "attend", "attended"],
+          "correct": 1
+        },
+        {
+          "id": 158,
+          "question": "It's essential that she ___ the truth.",
+          "options": ["tells", "tell", "told"],
+          "correct": 1
+        },
+        {
+          "id": 159,
+          "question": "I'd rather he ___ come tomorrow.",
+          "options": ["doesn't", "didn't", "won't"],
+          "correct": 1
+        },
+        {
+          "id": 160,
+          "question": "Suppose you ___ a million dollars, what would you do?",
+          "options": ["win", "won", "had won"],
+          "correct": 1
+        },
+        {
+          "id": 161,
+          "question": "He might ___ the exam if he had studied harder.",
+          "options": ["pass", "have passed", "passed"],
+          "correct": 1
+        },
+        {
+          "id": 162,
+          "question": "Could you ___ me where the station is?",
+          "options": ["say", "tell", "speak"],
+          "correct": 1
+        },
+        {
+          "id": 163,
+          "question": "She suggested that I ___ a doctor.",
+          "options": ["see", "saw", "seen"],
+          "correct": 0
+        },
+        {
+          "id": 164,
+          "question": "It's about time you ___ responsibility for your actions.",
+          "options": ["take", "took", "taken"],
+          "correct": 1
+        },
+        {
+          "id": 165,
+          "question": "I wish I ___ your advice earlier.",
+          "options": ["follow", "followed", "had followed"],
+          "correct": 2
+        },
+        {
+          "id": 166,
+          "question": "He behaves as though he ___ the company.",
+          "options": ["owns", "owned", "had owned"],
+          "correct": 1
+        },
+        {
+          "id": 167,
+          "question": "The boss demanded that the report ___ immediately.",
+          "options": ["is finished", "be finished", "was finished"],
+          "correct": 1
+        },
+        {
+          "id": 168,
+          "question": "Come what ___, I'll support you.",
+          "options": ["may", "might", "will"],
+          "correct": 0
+        },
+        {
+          "id": 169,
+          "question": "Be that as it ___, we must continue.",
+          "options": ["may", "might", "will"],
+          "correct": 0
+        },
+        {
+          "id": 170,
+          "question": "Far ___ it from me to criticize.",
+          "options": ["is", "be", "being"],
+          "correct": 1
+        },
+        {
+          "id": 171,
+          "question": "Try ___ he might, he couldn't solve the problem.",
+          "options": ["as", "though", "however"],
+          "correct": 0
+        },
+        {
+          "id": 172,
+          "question": "Such ___ his reputation that everyone trusted him.",
+          "options": ["is", "was", "were"],
+          "correct": 1
+        },
+        {
+          "id": 173,
+          "question": "The committee recommended that the proposal ___ rejected.",
+          "options": ["is", "be", "was"],
+          "correct": 1
+        },
+        {
+          "id": 174,
+          "question": "Should you ___ any problems, please contact us.",
+          "options": ["have", "had", "having"],
+          "correct": 0
+        },
+        {
+          "id": 175,
+          "question": "Were I ___ you, I would reconsider.",
+          "options": ["as", "like", "such as"],
+          "correct": 0
+        },
+        {
+          "id": 176,
+          "question": "Lest he ___ us, we must be careful.",
+          "options": ["hears", "hear", "heard"],
+          "correct": 1
+        },
+        {
+          "id": 177,
+          "question": "Much ___ I respect him, I disagree with his opinion.",
+          "options": ["as", "though", "however"],
+          "correct": 0
+        },
+        {
+          "id": 178,
+          "question": "However hard he ___, he couldn't succeed.",
+          "options": ["try", "tried", "tries"],
+          "correct": 1
+        },
+        {
+          "id": 179,
+          "question": "Whenever it ___ rain, take an umbrella.",
+          "options": ["might", "may", "should"],
+          "correct": 2
+        },
+        {
+          "id": 180,
+          "question": "The more he studied, ___ he became.",
+          "options": ["the more confused", "more confused", "most confused"],
+          "correct": 0
+        }
+      ]
+    }
+  }
+}
